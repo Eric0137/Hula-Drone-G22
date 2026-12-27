@@ -1,0 +1,5 @@
+# Recommended Python 3.11 virtual environment; not for the legacy Python 3.6 PyHULA wheel.
+opencv-contrib-python>=4.8,<5.0
+numpy>=1.25,<3
+scikit-learn>=1.3,<2
+joblib>=1.3,<2
