@@ -74,7 +74,7 @@ def run(source="webcam"):
                     except OSError as error:
                         print("Could not save the image:", error)
             station = f"Station {names[seen]}" if count >= 3 else ""
-        label = state["text"] + (" ...asking" if state["busy"] else "")
+        label = state["text"] + (" ...processing" if state["busy"] else "")
         # While a station is confirmed, show only the station
         key = show(frame, station or label + (" [AUTO]" if auto else ""))
         if key == ord("q"):
